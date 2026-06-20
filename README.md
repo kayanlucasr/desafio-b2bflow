@@ -152,11 +152,3 @@ Este projeto envolve conceitos importantes como:
 ## Autor
 
 Projeto desenvolvido como parte de um desafio técnico para vaga de estágio em desenvolvimento Python.
-
----
-
-## Observações
-
-* Certifique-se de que a instância da Z-API está conectada ao WhatsApp.
-* Os números devem estar no formato internacional (ex: 55 + DDD + número).
-* O Supabase deve estar com RLS configurado corretamente.
